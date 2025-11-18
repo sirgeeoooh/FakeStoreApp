@@ -4,7 +4,6 @@ function HomePage() {
   const navigate = useNavigate();
 
   const handleExploreClick = () => {
-    // Replace '/products' with your actual route
     navigate("/products");
   };
 
